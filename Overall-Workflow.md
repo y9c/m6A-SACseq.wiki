@@ -1,6 +1,4 @@
-Welcome to the m6A-SACseq wiki!
-
-![pipeline](./pipeline.png)
+![pipeline](pipeline.png)
 
 ## Quality control:
 
